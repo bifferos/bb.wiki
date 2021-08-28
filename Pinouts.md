@@ -18,6 +18,8 @@ J1 is 10-way 0.1 inch (2.54mm) pitch SIL (single-in-line) header.
 Pin 1 is the square pad (on the right in the picture below).
 </p>
 
+![cpu-j1.jpg](https://github.com/bifferos/bb/raw/master/devices/addonics/cpu-j1.jpg)
+
 <p>
 <table>
 <tr>
@@ -35,9 +37,6 @@ Pin 1 is the square pad (on the right in the picture below).
 <tr><td>9</td><td>Serial console output (3.3v) / GPIO8</td></tr>
 <tr><td>10</td><td>+3.3v</td></tr>
 </table>
-</td>
-<td>
-![cpu-j1.jpg](https://github.com/bifferos/bb/raw/master/devices/addonics/cpu-j1.jpg)
 </td>
 </tr>
 </table>

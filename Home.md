@@ -1,1 +1,1 @@
-Welcome to the bb wiki!
+Not much here for now, I'm afraid.  See the pinouts page for useful info.

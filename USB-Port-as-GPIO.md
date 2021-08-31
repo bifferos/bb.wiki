@@ -22,4 +22,5 @@ Of course, if you do have practically any broken USB device with an 'A' connecto
 
 ![](https://raw.githubusercontent.com/bifferos/bb/master/projects/usb_mod/usb6.jpg)
 
+The full rootfs (which can easily be placed on a 1MB flash device if you have one) can be found [here.](https://github.com/bifferos/bb/tree/master/tiny/files/doorbell).
 

@@ -24,3 +24,5 @@ Of course, if you do have practically any broken USB device with an 'A' connecto
 
 The full rootfs (which can easily be placed on a 1MB flash device if you have one) can be found [here.](https://github.com/bifferos/bb/tree/master/tiny/files/doorbell).
 
+The main [daemon script](https://github.com/bifferos/bb/blob/master/tiny/files/doorbell/service.sh) will send UDP packets at 10mS intervals so long as the button is pressed, and will sample the button at 1mS intervals to make sure it catches the press.
+
